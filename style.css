@@ -465,3 +465,23 @@ html.lang-en .en{ display:inline; }
   .btn{ width: 100%; text-align: center; }
   .about-cards{ grid-template-columns: 1fr; }
 }
+
+/* ---------- hero photo ---------- */
+.hero-photo{
+  width: 168px; height: 168px;
+  margin: 0 auto 1.5rem;
+  padding: 4px;
+  border-radius: 50%;
+  background: var(--grad-1);
+  box-shadow: var(--shadow);
+}
+.hero-photo img{
+  display: block;
+  width: 100%; height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--bg);
+}
+@media (max-width: 480px){
+  .hero-photo{ width: 128px; height: 128px; }
+}
